@@ -1,0 +1,42 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: "Sarah Mitchell",
+    role: "Interior Designer",
+    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+    rating: 5,
+    text: "Absolutely love the quality of furniture from Furni! The Nordic Lounge Chair I ordered exceeded my expectations. The craftsmanship is exceptional and delivery was super fast.",
+  },
+  {
+    id: 2,
+    name: "James Thompson",
+    role: "Homeowner",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+    rating: 5,
+    text: "Furni completely transformed my living room! The Modern Sofa Set is exactly as described – comfortable, stylish and great value for money. Will definitely order again.",
+  },
+  {
+    id: 3,
+    name: "Emma Rodriguez",
+    role: "Architect",
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+    rating: 5,
+    text: "As an architect, I recommend Furni to all my clients. The attention to detail and design quality is unmatched. The marble dining table is a showstopper in every home.",
+  },
+  {
+    id: 4,
+    name: "David Chen",
+    role: "Restaurant Owner",
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80",
+    rating: 4,
+    text: "We furnished our entire restaurant with Furni pieces. The bulk order support was excellent, and the commercial-grade quality has held up brilliantly over two years.",
+  },
+  {
+    id: 5,
+    name: "Lisa Patel",
+    role: "Home Blogger",
+    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80",
+    rating: 5,
+    text: "I feature Furni regularly on my blog because my followers are obsessed! Every piece photographs beautifully and the quality is always top-notch. Highly recommend!",
+  },
+];
